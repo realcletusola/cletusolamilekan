@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cletus Olamilekan – IT Project Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f4f7; --surface:#ffffff; --ink:#15203b; --muted:#56607a; --line:#d5dae4; --accent:#2b55d6; --accent-ink:#ffffff; --track:#e2e7f0;
+  --head:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1526; --surface:#171f36; --ink:#e8ecf7; --muted:#9aa5c3; --line:#2a3454; --accent:#8fa8ff; --accent-ink:#0f1526; --track:#222c49; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1526; --surface:#171f36; --ink:#e8ecf7; --muted:#9aa5c3; --line:#2a3454; --accent:#8fa8ff; --accent-ink:#0f1526; --track:#222c49; color-scheme: dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1rem;max-width:62ch}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+header.top{padding:1.25rem 0}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.name{font-family:var(--head);font-weight:700;font-size:1.1rem}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--ink)}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+section h2{font-size:1.75rem;margin-bottom:1.5rem}
+.hero{padding:3.5rem 0 3rem;border-top:0}
+.hero h1{font-size:clamp(2.4rem,7vw,4.4rem);font-weight:700;max-width:16ch;margin-bottom:1.25rem}
+.hero .lead{font-size:1.2rem;color:var(--muted);max-width:52ch;margin-bottom:2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:6px;text-decoration:none;font-weight:500;border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+/* career track: the hero's one memorable element */
+.track{display:grid;grid-template-columns:5fr 2fr 3fr;gap:4px;margin:0;padding:0;list-style:none}
+.track li{background:var(--track);padding:.9rem 1rem;border-radius:4px;min-height:5.2rem}
+.track li:last-child{background:var(--accent);color:var(--accent-ink)}
+.track b{display:block;font-family:var(--head);font-size:1.05rem}
+.track span{font-size:.88rem;opacity:.85}
+@media (max-width:640px){.track{grid-template-columns:1fr}.track li{min-height:0}}
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.when{color:var(--muted);font-size:.95rem}
+.job h3{font-size:1.25rem;margin-bottom:.25rem}
+.org{color:var(--muted);margin-bottom:.75rem}
+ul.plain{margin:0;padding-left:1.1rem}
+ul.plain li{margin-bottom:.4rem;max-width:62ch}
+@media (max-width:640px){.job{grid-template-columns:1fr;gap:.25rem}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.cols h3{font-size:1.05rem;margin-bottom:.6rem}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{padding:.3rem 0;border-bottom:1px solid var(--line)}
+.cols small{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.5rem}
+.card h3{font-size:1.2rem;margin-bottom:.5rem}
+.card p{color:var(--muted)}
+.card a{font-weight:500}
+.card:has(.cover){grid-column:1/-1;display:grid;grid-template-columns:11rem 1fr;gap:1.75rem;align-items:start}
+.cover{display:block;width:100%;max-width:11rem;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.buy{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+.buy .btn{padding:.6rem 1.1rem}
+@media (max-width:640px){.card:has(.cover){grid-template-columns:1fr}}
+/* Amazon country dropdown */
+.amz{position:relative}
+.amz summary{list-style:none;cursor:pointer}
+.amz summary::-webkit-details-marker{display:none}
+.amz summary::after{content:"▾";margin-left:.5rem}
+.amz[open] summary::after{content:"▴"}
+.amz-menu{position:absolute;z-index:20;top:calc(100% + .4rem);left:0;min-width:15rem;max-height:18rem;overflow:auto;margin:0;padding:.4rem;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.amz-menu a{display:block;padding:.55rem .75rem;border-radius:5px;color:var(--ink);text-decoration:none;font-weight:400}
+.amz-menu a:hover,.amz-menu a:focus-visible{background:var(--track)}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="name">Cletus Olamilekan</div>
+    <nav aria-label="Primary">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#writing">Writing</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>IT project manager who has built the systems and tested the defenses.</h1>
+    <p class="lead">I deliver software projects with the technical depth of a former lead engineer and a security-first mindset.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="#experience">See my experience</a>
+    </div>
+    <ol class="track" aria-label="Career path">
+      <li><b>Software developer</b><span>Freelance, 2019 to 2023</span></li>
+      <li><b>Lead engineer</b><span>2024</span></li>
+      <li><b>IT project manager</b><span>2025 to present</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>I’m an IT project manager with a background in software engineering. I started as a freelance developer, became a lead software engineer, and moved into project management in 2025.</p>
+    <p>Because I’ve written the code and led the engineers, I can scope work realistically, talk to developers in their own terms, and spot delivery risks early. My security training adds a habit of asking what could go wrong before it does.</p>
+    <p>I’m also the author of <em>The Scriptures of IT</em> and I’m starting a YouTube channel to share the contents of my book and other IT related contents.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="when">September 2025 to present</div>
+      <div>
+        <h3>IT Project Manager</h3>
+        <div class="org">GetDrives, ride-booking application</div>
+        <ul class="plain">
+          <li>Leading the project from the ground up, from first concept through delivery.</li>
+          <li>Writing and maintaining project documentation, including requirements and plans.</li>
+          <li>Sourcing and onboarding developers to build the delivery team.</li>
+          <li>Coordinating the team day to day and running meetings and planning sessions.</li>
+          <li>Communicating progress, risks, and decisions to stakeholders.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">January 2025 - September 2025</div>
+      <div>
+        <h3>Personal Goal Pursuit</h3>
+        <div class="org">Cybersecurity Professional Development & Practical Security Research</div>
+        <ul class="plain">
+          <li>Dedicated this period to applying my software engineering background and cybersecurity knowledge to practical security challenges, deepening my expertise in offensive security, vulnerability assessment, web application security, and security testing.</li>
+          <li>Automated Vulnerability Scanning Tool: Designed and developed an automated vulnerability scanning tool to streamline security assessments and identify potential vulnerabilities in web applications and systems.</li>
+          <li>Web Application Security: Completed hands-on learning paths in Junior Penetration Testing and Web Application Penetration Testing through TryHackMe, alongside practical web security training on PortSwigger Web Security Academy.</li>
+          <li>Security Standards & Governance: Expanded knowledge of information security management systems, risk management, and ISO/IEC 27001:2022 requirements.</li>
+          <li>Certifications & Professional Training: Certified Red Team Analyst (CRTA), ISO/IEC 27001:2022, ISC2 Certified in Cybersecurity (CC)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">June 2024 - December 2024</div>
+      <div>
+        <h3>Lead Software Engineer</h3>
+        <div class="org">Lacc Holding</div>
+        <ul class="plain">
+          <li>Led a team of engineers in designing, building, and shipping software.</li>
+          <li>Supervised and built a prompt engineering application that integrates AI with the company’s internal software.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">November 2023 - June 2024</div>
+      <div>
+        <h3>Professional Development</h3>
+        <div class="org">Cybersecurity & Networking</div>
+        <ul class="plain">
+          <li>Computer Networking: Studied networking fundamentals, network architecture, protocols, communication models, and network infrastructure.</li>
+          <li>Vulnerability Analysis: Developed an understanding of security vulnerabilities, common attack vectors, security assessment methodologies, and risk identification.</li>
+          <li>Web Application Penetration Testing: Studied web application security testing, common web vulnerabilities, attack techniques, and security assessment practices.</li>
+          <li>Cybersecurity Fundamentals: Expanded my understanding of information security principles, threat analysis, defensive security practices, and application security.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">2019 to December 2023</div>
+      <div>
+        <h3>Freelance Software Developer</h3>
+        <div class="org">Independent</div>
+        <ul class="plain">
+          <li>Built and delivered software for clients, handling requirements through release.</li>
+          <li>Built a trading web application using Python and React.</li>
+          <li>Delivered fully functional websites and automation scripts for clients.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills and certifications</h2>
+    <div class="cols">
+      <div>
+        <h3>Project delivery</h3>
+        <ul>
+          <li>Project planning and documentation</li>
+          <li>Stakeholder communication</li>
+          <li>Team sourcing and coordination</li>
+          <li>Meeting facilitation</li>
+          <li>Risk management</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Technical background</h3>
+        <ul>
+          <li>Software development and engineering leadership</li>
+          <li>System design and code review</li>
+          <li>Security testing fundamentals</li>
+          <li>AI integration with internal software</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>CRTA</li>
+          <li>CNSP</li>
+          <li>ISO/IEC 27001:2022</li>
+          <li>PSM I <small>(in progress)</small></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:1.5rem;color:var(--muted)">I keep my security skills sharp through hands-on practice on TryHackMe, Hack The Box, and PortSwigger, and by following current research papers and security blogs.</p>
+  </div>
+</section>
+
+<section id="writing">
+  <div class="wrap">
+    <h2>Writing and content</h2>
+    <div class="cards">
+      <div class="card">
+        <img class="cover" width="300" height="300" alt="Cover of The Scriptures of IT" src="The_Scriptures_of_IT_Front_Cover.png">
+        <div class="bk">
+        <h3>The Scriptures of IT</h3>
+        <p>Now available: 100 Sermons on the Sins of Cybersecurity, DevOps, Software Engineering, Cloud, and IT Leadership.</p>
+        <div class="buy">
+          <details class="amz">
+            <summary class="btn primary">Buy on Amazon</summary>
+            <ul class="amz-menu">
+              <li><a href="https://www.amazon.com/dp/B0HRPYZPGG" rel="noopener">United States</a></li>
+              <li><a href="https://www.amazon.co.uk/dp/B0HRPYZPGG" rel="noopener">United Kingdom</a></li>
+              <li><a href="https://www.amazon.ca/dp/B0HRPYZPGG" rel="noopener">Canada</a></li>
+              <li><a href="https://www.amazon.com.au/dp/B0HRPYZPGG" rel="noopener">Australia</a></li>
+              <li><a href="https://www.amazon.ie/dp/B0HRPYZPGG" rel="noopener">Ireland</a></li>
+              <li><a href="https://www.amazon.de/dp/B0HRPYZPGG" rel="noopener">Germany</a></li>
+              <li><a href="https://www.amazon.fr/dp/B0HRPYZPGG" rel="noopener">France</a></li>
+              <li><a href="https://www.amazon.es/dp/B0HRPYZPGG" rel="noopener">Spain</a></li>
+              <li><a href="https://www.amazon.it/dp/B0HRPYZPGG" rel="noopener">Italy</a></li>
+              <li><a href="https://www.amazon.nl/dp/B0HRPYZPGG" rel="noopener">Netherlands</a></li>
+              <li><a href="https://www.amazon.com.be/dp/B0HRPYZPGG" rel="noopener">Belgium</a></li>
+              <li><a href="https://www.amazon.pl/dp/B0HRPYZPGG" rel="noopener">Poland</a></li>
+              <li><a href="https://www.amazon.se/dp/B0HRPYZPGG" rel="noopener">Sweden</a></li>
+              <li><a href="https://www.amazon.co.jp/dp/B0HRPYZPGG" rel="noopener">Japan</a></li>
+            </ul>
+          </details>
+          <!--<a class="btn ghost" href="#" rel="noopener">Buy on Selar</a>-->
+          <a class="btn ghost" href="#contact" rel="noopener">Contact to buy the paperback</a>
+        </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>YouTube channel</h3>
+        <p>Videos on IT, project management, and security, alongside the book. Find me at @cletus_and_it.</p>
+        <a href="https://youtube.com/@cletus_and_it" rel="noopener">Visit the channel</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Open to project management roles and contract work. The best way to reach me is by email.</p>
+    <p><a href="mailto:hello@cletusolamilekan.site">hello@cletusolamilekan.site</a></p>
+    <p><a href="https://www.linkedin.com/in/cletusolamilekan" rel="noopener">LinkedIn</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Cletus Olamilekan</div>
+</footer>
+
+<script>
+document.addEventListener('click',function(e){
+  document.querySelectorAll('.amz[open]').forEach(function(d){
+    if(!d.contains(e.target)) d.open=false;
+  });
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape') document.querySelectorAll('.amz[open]').forEach(function(d){d.open=false;});
+});
+</script>
+</body>
+</html>
